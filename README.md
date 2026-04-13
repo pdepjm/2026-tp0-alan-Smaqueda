@@ -1,6 +1,6 @@
 # Presentación
-Hola, mi nombre es Alan Sebastián Maqueda
-Legajo: 215.148-0
+- Hola, mi nombre es Alan Sebastián Maqueda
+- Legajo: 215.148-0
 
 ## Gustos y Pasatiempos
 - Aprecio mucho escuchar música, sobretodo melódica, ambient, taiwanesa, folk, etc
